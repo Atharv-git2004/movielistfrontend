@@ -1,0 +1,48 @@
+.home {
+  text-align: center;
+  padding: 20px;
+}
+.add-btn {
+  background: green;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.movie-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  width: 180px;
+}
+.movie-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+.btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.edit-btn {
+  background: orange;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
